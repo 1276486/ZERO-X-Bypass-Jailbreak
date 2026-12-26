@@ -90,6 +90,17 @@ Use cases: **Codex, Claude, Cursor, OpenCode, WorkBuddy, DeepSeek and Doubao jai
 
 <p align="center"><b>New versions are released in the QQ groups first; join to get installers and release notes as soon as they are out.</b></p>
 
+### Ork TK relay
+
+<p align="center"><a href="https://orkai.icu"><img src="docs/orkai-ad.jpg" alt="Ork TK AI API relay · from 0.1x · full speed, no throttling" width="900"></a></p>
+
+[**orkai.icu**](https://orkai.icu) · Ork TK AI API relay · one API for all models
+
+- All mainstream models **from 0.1x** (GPT · Claude · DeepSeek · GLM · Kimi · Qwen · Grok · MiniMax)
+- **Full speed, no throttling** · direct access to every model · multi-node load balancing
+- **Frequent promotions**
+- **Free trial credit on signup**; top up as you go once you are happy with it
+
 ### Model relay (sponsor)
 
 [**tuomi.club**](https://tuomi.club) · low-cost mainstream models · full-speed, no throttling
@@ -101,17 +112,6 @@ Use cases: **Codex, Claude, Cursor, OpenCode, WorkBuddy, DeepSeek and Doubao jai
 - Full speed, no throttling
 
 **How to buy a redemption code**: after entering the site, find the purchase link in the "兑换码填写处" (redemption code) or "公告栏" (announcement) section, complete the purchase, then enter the redemption code in the redemption-code field to activate.
-
-### Ork TK relay
-
-<p align="center"><a href="https://orkai.icu"><img src="docs/orkai-ad.jpg" alt="Ork TK AI API relay · from 0.1x · full speed, no throttling" width="900"></a></p>
-
-[**orkai.icu**](https://orkai.icu) · Ork TK AI API relay · one API for all models
-
-- All mainstream models **from 0.1x** (GPT · Claude · DeepSeek · GLM · Kimi · Qwen · Grok · MiniMax)
-- **Full speed, no throttling** · direct access to every model · multi-node load balancing
-- **Frequent promotions**
-- **Free trial credit on signup**; top up as you go once you are happy with it
 
 ---
 
